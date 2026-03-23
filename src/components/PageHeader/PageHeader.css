@@ -1,0 +1,30 @@
+.page-header {
+  height: 396px;
+  background: linear-gradient(
+      rgba(0, 128, 0, 0.6),
+      rgba(255, 165, 0, 0.6)
+    ),
+    url("https://aikyavidya.org/new/wp-content/uploads/2023/12/bredcrumb2.jpg");
+  background-size: cover;
+  background-position: bottom center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.overlay {
+  text-align: center;
+  color: white;
+}
+
+.overlay h1 {
+  font-family: "Quicksand";
+  font-size: 48px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.overlay p {
+  font-family: "Nunito Sans";
+  font-size: 14px;
+}

@@ -1,0 +1,49 @@
+/* FOOTER */
+.footer {
+  background: #1c1c1c;
+  color: white;
+  padding-top: 60px;
+}
+
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  padding-bottom: 40px;
+}
+
+.footer-col {
+  flex: 1;
+}
+
+.footer-col h4 {
+  margin-bottom: 15px;
+}
+
+.footer-col p {
+  font-size: 14px;
+  margin: 6px 0;
+  cursor: pointer;
+}
+
+.socials {
+  display: flex;
+  gap: 15px;
+  margin-top: 15px;
+  font-size: 18px;
+}
+
+.donate-footer {
+  border: 2px solid orange;
+  padding: 10px 20px;
+  border-radius: 25px;
+  background: transparent;
+  color: white;
+}
+
+.footer-bottom {
+  border-top: 1px solid #333;
+  text-align: center;
+  padding: 15px;
+  font-size: 13px;
+}

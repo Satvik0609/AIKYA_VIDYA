@@ -1,0 +1,174 @@
+/* Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&family=Nunito+Sans:wght@400;600&display=swap');
+
+body {
+  margin: 0;
+  font-family: 'Nunito Sans', sans-serif;
+}
+
+/* Container */
+.container {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Topbar */
+.topbar {
+  background: #232323;
+  color: #fff;
+  font-size: 14px;
+  padding: 8px 0;
+}
+
+.topbar .right {
+  display: flex;
+  gap: 20px;
+}
+
+/* Navbar */
+.navbar {
+  background: #fff;
+  padding: 15px 0;
+  border-bottom: 1px solid #eee;
+}
+
+/* Logo */
+.logo-box {
+  width: 160px;
+  height: 50px;
+  background: #ddd;
+}
+
+/* Menu */
+.menu > ul {
+  list-style: none;
+  display: flex;
+  gap: 28px;
+  margin: 0;
+  padding: 0;
+}
+
+.menu li {
+  font-family: 'Quicksand', sans-serif;
+  font-weight: 700;
+  font-size: 16px;
+}
+
+/* 🔥 NAV LINKS */
+.nav-link {
+  text-decoration: none;
+  color: #232323;
+  transition: 0.3s;
+}
+
+/* ✅ ONLY ACTIVE LINK */
+.nav-link.active {
+  color: #f74f22;
+}
+
+
+
+/* Button */
+.donate-btn {
+  border: 2px solid #F74F22;
+  padding: 10px 20px;
+  border-radius: 30px;
+  font-family: 'Quicksand', sans-serif;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.donate-btn:hover {
+  background: #F74F22;
+  color: white;
+}
+
+
+
+.nav-item {
+  position: relative;
+}
+
+/* NAV ITEM */
+.nav-item {
+  position: relative;
+}
+
+/* NAV ITEM */
+.dropdown {
+  position: relative;
+}
+
+/* ARROW */
+.arrow {
+  font-size: 12px;
+  margin-left: 5px;
+}
+
+/* DROPDOWN MENU */
+.dropdown-menu {
+  position: absolute;
+  top: 55px;
+  left: 0;
+  list-style: none;
+
+  background: #fff;
+  border-radius: 18px;
+
+  padding: 25px 35px;
+  min-width: 240px;
+
+  box-shadow: 0px 20px 50px rgba(0,0,0,0.15);
+
+  /* 🔥 FIX: FORCE VERTICAL */
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(10px);
+  transition: all 0.3s ease;
+
+  z-index: 9999;
+}
+
+/* EACH ITEM FULL WIDTH */
+.dropdown-menu li {
+  width: 100%;
+}
+
+/* SHOW DROPDOWN */
+.dropdown:hover .dropdown-menu {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+/* LINKS */
+.dropdown-link {
+  display: block;
+  width: 100%;
+  padding: 10px 0;
+
+  font-size: 15px;
+  color: #232323; /* ✅ DEFAULT BLACK */
+  text-decoration: none;
+  font-weight: 500;
+
+  transition: 0.3s;
+}
+
+/* HOVER */
+.dropdown-link:hover {
+  color: #F74F22; /* ✅ ORANGE ONLY ON HOVER */
+}
+
+/* ACTIVE */
+.dropdown-link.active {
+  color: #F74F22;
+}

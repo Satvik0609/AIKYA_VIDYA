@@ -1,0 +1,15 @@
+/* index.css */
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #f6f3ee;
+}
+
+.container {
+  width: 1200px;
+  margin: auto;
+}
+
+.section {
+  padding: 80px 0;
+}
